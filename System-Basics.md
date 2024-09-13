@@ -2,7 +2,7 @@ Idea: Time pressure on categories
 
 Set-up: 2 types of conditions: 
 * Time conditions: 
-  * Control condition -> no time pressure imposed on the user; they can take the session at their own pace.
+  * Control condition -> No time pressure imposed on the user; they can take the session at their own pace.
   * Time pressure condition -> The user must answer each question before the time runs out. 
 
 * Categories conditions (maximum 2):
