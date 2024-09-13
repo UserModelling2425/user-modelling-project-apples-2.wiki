@@ -2,13 +2,13 @@ Idea: Time pressure on categories
 
 Set-up: 2 types of conditions: 
 * Time conditions: 
-* * Control condition -> no time pressure imposed on the user; they can take the session at their own pace.
-* * Time pressure condition -> The user must answer each question before the time runs out. 
+  * Control condition -> no time pressure imposed on the user; they can take the session at their own pace.
+  * Time pressure condition -> The user must answer each question before the time runs out. 
 
 * Categories conditions (maximum 2):
-* * Language
-* * Flags
-* * Facts
+  * Language
+  * Flags
+  * Facts
 
 Because we have not decided on the categories yet, the two types of learning information in the Category condition shall be named Category 1 and Category 2 from here onward.
 
@@ -24,7 +24,8 @@ Furthermore, we want to see if time pressure affects different learning informat
 
 Feedback is more than welcome! Thank you in advance!
 
-Bibliography:
+**Bibliography:**
+
 Bos, M. G., Schuijer, J., Lodestijn, F., Beckers, T., & Kindt, M. (2014). Stress enhances reconsolidation of declarative memory. Psychoneuroendocrinology, 46, 102–113. https://doi.org/10.1016/j.psyneuen.2014.04.011
 
 McCoy, S. K., Hutchinson, S., Hawthorne, L., Cosley, B. J., & Ell, S. W. (2013). Is pressure stressful? The impact of pressure on the stress response and category learning. Cognitive Affective & Behavioral Neuroscience, 14(2), 769–781. https://doi.org/10.3758/s13415-013-0215-1
