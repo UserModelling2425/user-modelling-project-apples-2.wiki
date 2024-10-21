@@ -17,7 +17,7 @@ A brief description of the ADHD population and why they are interesting to look 
 * People with ADHD might have a hard time keeping focused (American Psychiatric Association 2013).
 * Users with ADHD might not do/perform as well in school (American Psychiatric Association 2013).
 * Misjudge (and inclination of overestimation in comparison to control group) of time by young people with ADHD in the meta-analysis from Zheng et al. (2022). However, the time precision diminishes with increased age (the participants ranged from age 6 to 19) between ADHD and the control group (Zheng et al., 2022).
-* Stein (2016) found that those with high ADHD scores did better than the control group under a supposed ‘high time pressure’ condition. Their high pressure condition entailed (in short) telling participants that 10 minutes is not enough for the test, whereas the low pressure group was told that 10 minutes was enough. Both groups were told that either previous participants could (low pressure) or could not (high pressure) finish within that time depending on the group condition (Stein, 2016).
+* Stein (2016) found that those with high ADHD (symptoms) scores did better than the control group under a supposed ‘high time pressure’ condition. Their high pressure condition entailed (in short) telling participants that 10 minutes is not enough for the test, whereas the low pressure group was told that 10 minutes was enough. Both groups were told that either previous participants could (low pressure) or could not (high pressure) finish within that time depending on the group condition (Stein, 2016).
 
 
 
